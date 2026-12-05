@@ -23,7 +23,7 @@ app.use(cookieParser());
 
 app.get("/health", (req, res) => {
   res.json({
-    msg: "healthy server",
+    msg: "healthy server response",
   });
 });
 app.use("/auth", authRouter);
