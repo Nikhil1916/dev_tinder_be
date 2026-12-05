@@ -5,9 +5,11 @@ on:
   push:
     branches:
       - aws-task
+      - '*.*.*-release'
   pull_request:
     branches:
       - aws-task
+      - '*.*.*-release'
 
 jobs:
   lint:
