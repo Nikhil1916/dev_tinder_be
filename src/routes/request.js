@@ -37,7 +37,7 @@ requestRouter.post("/send/:status/:toUserId", userAuth, async (req, res) => {
 
     await connectionRequest.save(); 
     if(status == "interested") {
-      const emailRes = await sendEmail.run(
+      const _emailRes = await sendEmail.run(
         "A new friend request from " + req.user.firstName,
         req.user.firstName + " is " + status + " in your profile",
         toUser?.emailId

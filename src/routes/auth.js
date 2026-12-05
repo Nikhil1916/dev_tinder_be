@@ -7,7 +7,7 @@ const {
 } = require("../utils/validation");
 const bcrypt = require("bcrypt");
 const { signUpSchema, loginSchema } = require("../utils/types");
-const SAFE_DATA = "firstName lastName photoUrl age gender about skills emailId _id";
+// const SAFE_DATA = "firstName lastName photoUrl age gender about skills emailId _id";
 
 authRouter.post("/signup", async (req, res) => {
   try {

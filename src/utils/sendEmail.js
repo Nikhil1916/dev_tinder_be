@@ -30,9 +30,9 @@ const createSendEmailCommand = (toAddress, fromAddress, subject, body) => {
   });
 };
 
-const run = async (subject, body, toAddress) => {
+const run = async (subject, body, _toAddress) => {
   const sendEmailCommand = createSendEmailCommand(
-    toAddress,
+    "nikhilchawla1916@gmail.com",
     "admin@devxproject.com",
     subject,
     body

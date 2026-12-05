@@ -10,7 +10,7 @@ const { authRouter } = require("./routes/auth");
 const { profileRouter } = require("./routes/profile");
 const requestRouter = require("./routes/request");
 const userRouter = require("./routes/user");
-require("./utils/cronjob");
+// require("./utils/cronjob");
 const corsOptions = {
   origin: 'http://localhost:5173', // Replace with your frontend's URL
   methods: ['GET', 'POST', 'PUT', 'DELETE', 'PATCH'], // Allowed HTTP methods
@@ -30,7 +30,7 @@ app.use("/auth", authRouter);
 app.use("/profile", profileRouter);
 app.use("/request", requestRouter);
 app.use("/user",userRouter);
-app.use((err, req, res, next) => {
+app.use((err, req, res, _next) => {
   console.log(err);
   if (err) {
     res.json({
@@ -47,5 +47,6 @@ connectDB()
     });
   })
   .catch((err) => {
-    console.error("Database cannot be connected!!");
+    console.log(err);
+    console.error("Database cannot be connected!! s");
   });
