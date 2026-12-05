@@ -3,7 +3,7 @@ const { subDays, startOfDay, endOfDay } = require("date-fns");
 const sendEmail = require("./sendEmail");
 const ConnectionRequestModel = require("../model/connectionRequest");
 cron.schedule('* 8 * * *', async() => {
-  return; // stopped this as aws limit was getting reached
+  // return; // stopped this as aws limit was getting reached
   try {
     const yesterday = subDays(new Date(),0); 
     const yesterdayStart = startOfDay(yesterday);
