@@ -30,7 +30,7 @@ app.use("/auth", authRouter);
 app.use("/profile", profileRouter);
 app.use("/request", requestRouter);
 app.use("/user",userRouter);
-app.use((err, req, res, _next) => {
+app.use((err, req, res, next) => {
   console.log(err);
   if (err) {
     res.json({
