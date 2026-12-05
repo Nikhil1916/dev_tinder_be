@@ -1,2 +1,4 @@
 node_modules
 .env
+github-actions-deploy
+github-actions-deploy.pub
